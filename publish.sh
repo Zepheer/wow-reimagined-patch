@@ -17,7 +17,7 @@ set -euo pipefail
 
 REPO="Zepheer/wow-reimagined-patch"
 SHARED_ADDONS=(DungeonObjective ConversionTherapy FishingLog ReagentBankUI AIO_Client MythicPlusMedia)
-OWN_ADDONS=(Talented)
+OWN_ADDONS=(Talented ReimaginedResources)
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$HERE"
