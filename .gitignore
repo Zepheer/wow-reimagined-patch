@@ -1,0 +1,4 @@
+# Binaries go out as GitHub release files, never as commits.
+*.MPQ
+*.zip
+dist/
