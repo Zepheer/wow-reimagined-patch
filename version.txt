@@ -1,0 +1,8 @@
+# Read by ReimaginedPatcher.bat. One key=value per line.
+version=1
+patches=patch-4.MPQ
+sha256_patch-4.MPQ=8781e579b982a6e22005c130d706046610fdb47c7b806cbbccbb91467cc0f0d2
+addons_sha256=ec0b413ee4a2ec582e97de3700d4d2444092a088746fd2e83a10671cc27d43b9
+addons_list=DungeonObjective,ConversionTherapy,FishingLog,ReagentBankUI,AIO_Client,MythicPlusMedia,Talented
+patcher_sha256=074c418f4c9050540c1772d3a5daf3a1d7120119c1ef96088f224cef2980ae28
+notes=First version: the new Talented with three-tree selection.
