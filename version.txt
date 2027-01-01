@@ -1,9 +1,9 @@
 # Read by ReimaginedPatcher.bat. One key=value per line.
-version=2
+version=3
 patches=patch-4.MPQ,patch-5.MPQ
 sha256_patch-4.MPQ=8781e579b982a6e22005c130d706046610fdb47c7b806cbbccbb91467cc0f0d2
-sha256_patch-5.MPQ=309e2737fb04a8d4a16d76167d4c17c6b8df9b1ba96a40581345157b961b2f5b
-addons_sha256=304c2b15b6f5295da9d586514c7140a9d0f9ad4861c9ce9005248402bc2be255
+sha256_patch-5.MPQ=fe69665da283e13393d2c375fd69d6ee678574225f78b252e1d544e98c803241
+addons_sha256=6939d5d4431ee56b7461ba677f7749ea1d6cdccbb09ef384f105854338f6cf18
 addons_list=DungeonObjective,ConversionTherapy,FishingLog,ReagentBankUI,AIO_Client,MythicPlusMedia,Talented,ReimaginedResources
 patcher_sha256=074c418f4c9050540c1772d3a5daf3a1d7120119c1ef96088f224cef2980ae28
-notes=Overpower no longer uses combo points. New resource bars show mana, rage, energy, runes and combo points for all three of your trees (/resources). Talented can plan any three trees and preview the skills. The Skills window shows all your weapon and armor skills.
+notes=Each of your three trees now has its own tab in the spellbook. Once you spend a talent point, all three trees lock until you reset your talents, and Talented now shows this.
