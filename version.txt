@@ -1,9 +1,9 @@
 # Read by ReimaginedPatcher.bat. One key=value per line.
-version=5
+version=6
 patches=patch-4.MPQ,patch-5.MPQ
 sha256_patch-4.MPQ=8781e579b982a6e22005c130d706046610fdb47c7b806cbbccbb91467cc0f0d2
-sha256_patch-5.MPQ=472dfbd4835c46fcdc42bdfbe8d171649873fd6e1739a08306ea0eb612db655b
+sha256_patch-5.MPQ=c119a9c0975500074e1e5a6bd3cbf9a8ba70816b8287527d4b36c6c64b3e8de1
 addons_sha256=ad95c5408a6936e3bfba2fd04fe61525ed3c89392ee5514093349eafb8143d64
 addons_list=DungeonObjective,ConversionTherapy,FishingLog,ReagentBankUI,AIO_Client,MythicPlusMedia,Talented,ReimaginedResources
 patcher_sha256=074c418f4c9050540c1772d3a5daf3a1d7120119c1ef96088f224cef2980ae28
-notes=Warrior abilities no longer need a stance. Click your active stance to turn it off. Stances no longer change your main action bar, so move any abilities from your old stance bars back to it.
+notes=Horde and Alliance are allies: both sides are friendly in towns and in the open world, and can group, trade and quest together. Battlegrounds, arenas and Wintergrasp are still fights.
