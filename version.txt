@@ -1,9 +1,9 @@
 # Read by ReimaginedPatcher.bat. One key=value per line.
-version=4
+version=5
 patches=patch-4.MPQ,patch-5.MPQ
 sha256_patch-4.MPQ=8781e579b982a6e22005c130d706046610fdb47c7b806cbbccbb91467cc0f0d2
-sha256_patch-5.MPQ=23f9c80ec90344885badc95ad83e8bd9d44209dd1fa52677e35ada7b8786e436
+sha256_patch-5.MPQ=472dfbd4835c46fcdc42bdfbe8d171649873fd6e1739a08306ea0eb612db655b
 addons_sha256=ad95c5408a6936e3bfba2fd04fe61525ed3c89392ee5514093349eafb8143d64
 addons_list=DungeonObjective,ConversionTherapy,FishingLog,ReagentBankUI,AIO_Client,MythicPlusMedia,Talented,ReimaginedResources
 patcher_sha256=074c418f4c9050540c1772d3a5daf3a1d7120119c1ef96088f224cef2980ae28
-notes=Drain Soul comes with every warlock tree and sits in the General tab of the spellbook. Talented menus no longer list single classes. The character sheet shows Mana Regen for every class.
+notes=Warrior abilities no longer need a stance. Click your active stance to turn it off. Stances no longer change your main action bar, so move any abilities from your old stance bars back to it.
